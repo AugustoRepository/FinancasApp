@@ -1,0 +1,37 @@
+services:
+
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: financas-app-sqlserver
+    environment:
+      ACCEPT_EULA: "Y"
+      SA_PASSWORD: "Coti@2026"
+      MSSQL_PID: "Developer"
+    ports:
+      - "1435:1433"
+    volumes:
+      - sqlserver_data:/var/opt/mssql
+    networks:
+      - financas-network
+
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: financas-app-rabbitmq
+    environment:
+      RABBITMQ_DEFAULT_USER: "coti"
+      RABBITMQ_DEFAULT_PASS: "coti"
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    volumes:
+      - rabbitmq_data:/var/lib/rabbitmq
+    networks:
+      - financas-network
+
+networks:
+  financas-network:
+    driver: bridge
+
+volumes:
+  sqlserver_data:
+  rabbitmq_data:

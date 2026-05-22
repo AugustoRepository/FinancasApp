@@ -1,0 +1,6 @@
+@FinancasApp.Api_HostAddress = http://localhost:5098
+
+GET {{FinancasApp.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

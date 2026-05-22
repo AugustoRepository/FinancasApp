@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Itens de Solução/">
+    <File Path="docker-compose.yml" />
+  </Folder>
+  <Project Path="FinancasApp.Api/FinancasApp.Api.csproj" />
+  <Project Path="FinancasApp.Worker/FinancasApp.Worker.csproj" Id="31f24e7a-1b5b-4284-8553-d6b0d973d5a9" />
+</Solution>
