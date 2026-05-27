@@ -2,6 +2,7 @@
   <Folder Name="/Itens de Solução/">
     <File Path="docker-compose.yml" />
   </Folder>
+  <Project Path="FinancasApp.AiAgent/FinancasApp.AiAgent.csproj" Id="85718ee5-9d60-45bb-91e8-4ef059c7f82e" />
   <Project Path="FinancasApp.Api/FinancasApp.Api.csproj" />
   <Project Path="FinancasApp.Worker/FinancasApp.Worker.csproj" Id="31f24e7a-1b5b-4284-8553-d6b0d973d5a9" />
 </Solution>
